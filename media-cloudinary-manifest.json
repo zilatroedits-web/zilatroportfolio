@@ -1,0 +1,281 @@
+{
+  "cloudName": "kfg4byix",
+  "assets": {
+    "AI E-commerce/119 Revised Hook 3.mp4": {
+      "publicId": "portfolio/96128e25fc5980f28948cba20bedf823068c7af6e9a052c6037e654cd7409491",
+      "resourceType": "video",
+      "sourceSha256": "01ae2d7de9601fc94f8f636e95cfb051bee4bc7badd9a837a122d8c9fdcd9f13",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796652952/portfolio/96128e25fc5980f28948cba20bedf823068c7af6e9a052c6037e654cd7409491.mp4?_a=BAMAROUu0"
+    },
+    "AI E-commerce/123 Headline Revised 1.mp4": {
+      "publicId": "portfolio/6fa06fa4d10d2b2263d11576003e99527f614b9f5c8df98191d34c9f057b9b40",
+      "resourceType": "video",
+      "sourceSha256": "fdf01e272d0807f5c51e835bdad9333b02a7da2b500bcec102fac753f258cfc5",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796652957/portfolio/6fa06fa4d10d2b2263d11576003e99527f614b9f5c8df98191d34c9f057b9b40.mp4?_a=BAMAROUu0"
+    },
+    "AI E-commerce/124 Offer Hook 1.mp4": {
+      "publicId": "portfolio/b8c154cfeb79879d32e32fd39c018c0386d3abd8905a22b581d195a724993e1e",
+      "resourceType": "video",
+      "sourceSha256": "4bd94c1db19c66473fbfc324de962c32bd0973c1520d9ec6e9d14ab755a56913",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796652959/portfolio/b8c154cfeb79879d32e32fd39c018c0386d3abd8905a22b581d195a724993e1e.mp4?_a=BAMAROUu0"
+    },
+    "AI E-commerce/130 (1).mp4": {
+      "publicId": "portfolio/05a22b9ba71af73c05018312458fecb4b662766a6a5a2b0a3e5531195cd85b60",
+      "resourceType": "video",
+      "sourceSha256": "423d080093c7efeac0b456de9f460a952a7a43d78c79f0a4f1260b4a2a762f88",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796652962/portfolio/05a22b9ba71af73c05018312458fecb4b662766a6a5a2b0a3e5531195cd85b60.mp4?_a=BAMAROUu0"
+    },
+    "ai ugc/127 (1).mp4": {
+      "publicId": "portfolio/aa8911d9a1bf72a19713f54058c42242eb52f2bc33aee791e7d0188cf9e13290",
+      "resourceType": "video",
+      "sourceSha256": "7a4c23205e187d8b94966b939ac1319b041a7e4078a72190adcfcd63b4515338",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796652971/portfolio/aa8911d9a1bf72a19713f54058c42242eb52f2bc33aee791e7d0188cf9e13290.mp4?_a=BAMAROUu0"
+    },
+    "ai ugc/128 (1).mp4": {
+      "publicId": "portfolio/02f9bf21307155dccc4bd4ae11a6854b4a5c51b2b5f49585bf696d341b73455a",
+      "resourceType": "video",
+      "sourceSha256": "026247ab4305716fc7c1af7b9d81fc99e27f9e96f69783741eab19f9e1a49226",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796652983/portfolio/02f9bf21307155dccc4bd4ae11a6854b4a5c51b2b5f49585bf696d341b73455a.mp4?_a=BAMAROUu0"
+    },
+    "ai ugc/137 (1).mp4": {
+      "publicId": "portfolio/5d172491f430ae2e0c09faa09fc1e9f1a43004381c7f3a7543dd77a19436f579",
+      "resourceType": "video",
+      "sourceSha256": "679753cacfd7077b0b46e9121841bda24986b1581736011831a1556eaa0065f2",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796652999/portfolio/5d172491f430ae2e0c09faa09fc1e9f1a43004381c7f3a7543dd77a19436f579.mp4?_a=BAMAROUu0"
+    },
+    "ai ugc/139 (1).mp4": {
+      "publicId": "portfolio/bee1f5db4c8efa2f69d55356a1c1615291ffb829d74efec3c27f37c6f94dc811",
+      "resourceType": "video",
+      "sourceSha256": "152a646d68ed02ba6e259d13efcc5bacf38d489bcd765e474803d21978f0bfbb",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653012/portfolio/bee1f5db4c8efa2f69d55356a1c1615291ffb829d74efec3c27f37c6f94dc811.mp4?_a=BAMAROUu0"
+    },
+    "ai ugc/vid 1.mp4": {
+      "publicId": "portfolio/44fa0d19598b90b3909a3c58d763e013b6dc3654a8adcbbd167b9dec6924af40",
+      "resourceType": "video",
+      "sourceSha256": "87810ad073e4b0eb297d54845b8d58b3720e81b350c6504dc73bb2506ad5c5c6",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653025/portfolio/44fa0d19598b90b3909a3c58d763e013b6dc3654a8adcbbd167b9dec6924af40.mp4?_a=BAMAROUu0"
+    },
+    "ai ugc/vid 2.mp4": {
+      "publicId": "portfolio/878f29f6e60e54a78d4af5f0de369bf0bda5e2f1dadd1a7f62139cc1fca8b48a",
+      "resourceType": "video",
+      "sourceSha256": "59dd62202b699744239dad6cd1358eb32c13f3c2d6d4ac8f3ac964fe45e69996",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653044/portfolio/878f29f6e60e54a78d4af5f0de369bf0bda5e2f1dadd1a7f62139cc1fca8b48a.mp4?_a=BAMAROUu0"
+    },
+    "ai ugc/vid 6.mp4": {
+      "publicId": "portfolio/a3983951cc8f1ac7021c7b453bf57ba60350d65f51237ea74ae7df2c81bcd8ae",
+      "resourceType": "video",
+      "sourceSha256": "496a95c2129c0c69c6973c1cbdd0564740bafa01fc1d08d7f8e2caa449dcb86b",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653058/portfolio/a3983951cc8f1ac7021c7b453bf57ba60350d65f51237ea74ae7df2c81bcd8ae.mp4?_a=BAMAROUu0"
+    },
+    "ai ugc/vid 7.mp4": {
+      "publicId": "portfolio/62879a62afb4939f4035f1bccbcec218e4f8249ff61bcb0265f4895e094ba3b1",
+      "resourceType": "video",
+      "sourceSha256": "c3bd04926facb372e1b4b3599d1d0b417cc6d5b44176cd441a97e8f1f6e5e4fe",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653067/portfolio/62879a62afb4939f4035f1bccbcec218e4f8249ff61bcb0265f4895e094ba3b1.mp4?_a=BAMAROUu0"
+    },
+    "bbhugme/Bbhugme_JULY_UGC-1_Lara_BROAD_Mix_9x16.mp4": {
+      "publicId": "portfolio/293e195cdbe59d0495c191349e9f37f9758bb9d0781ece7e402e26342371065a",
+      "resourceType": "video",
+      "sourceSha256": "9c3d577f96920300a2707679e8372ef97eb8d32b9c6c9aab959b22ef0283733f",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653074/portfolio/293e195cdbe59d0495c191349e9f37f9758bb9d0781ece7e402e26342371065a.mp4?_a=BAMAROUu0"
+    },
+    "bbhugme/Bbhugme_MAY_UGC-2_Samantha_UK_Mix_9x16.mp4": {
+      "publicId": "portfolio/430c5e07593a8f5987c33fd51317771e4162a136159b60045b6bb03c7c554094",
+      "resourceType": "video",
+      "sourceSha256": "310badb354012c860582be0e8946a37975932aa1745ed64a27209965615059fe",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653086/portfolio/430c5e07593a8f5987c33fd51317771e4162a136159b60045b6bb03c7c554094.mp4?_a=BAMAROUu0"
+    },
+    "corkbox/CorkBox_APR_LOCALISATION-1_-_NINA_UK_Mix_Review_Gift-giver_9x16.mov": {
+      "publicId": "portfolio/f0fbbd509066d14f0134bcf7b744fc5de4ae60f1507f96f00a8cf7c6bf973e8b",
+      "resourceType": "video",
+      "sourceSha256": "4fc60a043dbdd99932469e4992145cf3386cb4a74a76f84fe779bbf0e35d0e40",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653095/portfolio/f0fbbd509066d14f0134bcf7b744fc5de4ae60f1507f96f00a8cf7c6bf973e8b.mp4?_a=BAMAROUu0"
+    },
+    "corkbox/CorkBox_JUN_UGC-4_Corkbox_UK_Mix_9x16.mp4": {
+      "publicId": "portfolio/0d457f6c44d7fab7c1ddc31f2f4745fb140547bb5b50b3b1d8548c34f7e9c03f",
+      "resourceType": "video",
+      "sourceSha256": "fc0b8622c6c7e0c7a7bbebfdb5a94b1bab052c88f33a19522207d24fe0454e03",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653103/portfolio/0d457f6c44d7fab7c1ddc31f2f4745fb140547bb5b50b3b1d8548c34f7e9c03f.mp4?_a=BAMAROUu0"
+    },
+    "localization/1bb6e7433b75a150905d31d45ef32c52.mp4": {
+      "publicId": "portfolio/95274f26c36215f8802c6a11639e58b0dc73e2cfe38195405edf2bbc0a34c839",
+      "resourceType": "video",
+      "sourceSha256": "e33a60ee4473f2970219738236fe3cf88bac12f523762cbb5313e63bbd6cf607",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653108/portfolio/95274f26c36215f8802c6a11639e58b0dc73e2cfe38195405edf2bbc0a34c839.mp4?_a=BAMAROUu0"
+    },
+    "localization/65ec80b9512b1b9c69d5086612c55e6a.mp4": {
+      "publicId": "portfolio/117c514f24c74f68164e0d1ef44ecc03d3be5f93fa462f6fe2ae7d1da6f92ca3",
+      "resourceType": "video",
+      "sourceSha256": "d79b79837bee0fbdfa868cb53a25e3fa6cc0f23564af2b216d3b257ffa443c07",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653110/portfolio/117c514f24c74f68164e0d1ef44ecc03d3be5f93fa462f6fe2ae7d1da6f92ca3.mp4?_a=BAMAROUu0"
+    },
+    "localization/7bebbdaf081f1b352f53a0e88f4e919b.mp4": {
+      "publicId": "portfolio/5c090f1b8419ab35907d658fee7141f38b28c9694e2621af7726e8f161b55915",
+      "resourceType": "video",
+      "sourceSha256": "23aa49455aaf15f73bf8612e1f8f1da7cb8b7d0ffb769f7f5c827e00b968a77e",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653112/portfolio/5c090f1b8419ab35907d658fee7141f38b28c9694e2621af7726e8f161b55915.mp4?_a=BAMAROUu0"
+    },
+    "localization/UK ENGLISH.mp4": {
+      "publicId": "portfolio/adfa61cb534a455222891fbd04cc57ad5411b53176ef7e30609d19ba2f855f33",
+      "resourceType": "video",
+      "sourceSha256": "fa1121dbb25dd2dd5e6d59b6dff3beff78de08ef933e57ad8793a28bb9dee3cd",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653115/portfolio/adfa61cb534a455222891fbd04cc57ad5411b53176ef7e30609d19ba2f855f33.mp4?_a=BAMAROUu0"
+    },
+    "logos/bbhugme.jpg": {
+      "publicId": "portfolio/93b3f3978fc0af4e48bcfc82ef9e93bd83497b3d9e30cf00e7b30b5439156b4b",
+      "resourceType": "image",
+      "sourceSha256": "6bb012a98bf59e7afffefac346d18f4856b08a7a7fd15f9222a028cec54059d4",
+      "url": "https://res.cloudinary.com/kfg4byix/image/upload/f_auto,q_auto/v1796653116/portfolio/93b3f3978fc0af4e48bcfc82ef9e93bd83497b3d9e30cf00e7b30b5439156b4b?_a=BAMAROUu0"
+    },
+    "logos/Corkbox.png": {
+      "publicId": "portfolio/c5b1da9c517077c4d469dc08b2a76e79a533605b25fbf7e7da65cc4192519d56",
+      "resourceType": "image",
+      "sourceSha256": "d455f6bd6156b3eec0bfc27f3205a73b4537e9d7168215bba6b2006aed8d0e56",
+      "url": "https://res.cloudinary.com/kfg4byix/image/upload/f_auto,q_auto/v1796653117/portfolio/c5b1da9c517077c4d469dc08b2a76e79a533605b25fbf7e7da65cc4192519d56?_a=BAMAROUu0"
+    },
+    "logos/OMHU.webp": {
+      "publicId": "portfolio/bebc7d4268ef64fd539ce963bd3005522f4b6de5f45b87765506bb42bfe2d0b6",
+      "resourceType": "image",
+      "sourceSha256": "9f552c8c750716ece5f9e0937686245cd4eb31b0cdf27b3e07e84459ae7d54e4",
+      "url": "https://res.cloudinary.com/kfg4byix/image/upload/f_auto,q_auto/v1796653118/portfolio/bebc7d4268ef64fd539ce963bd3005522f4b6de5f45b87765506bb42bfe2d0b6?_a=BAMAROUu0"
+    },
+    "logos/Ooono.png": {
+      "publicId": "portfolio/8c5caf4deb119f27d6266ce531a53fb9969546cdf46a1fd820e440c43fb99756",
+      "resourceType": "image",
+      "sourceSha256": "64e5138b8221587a6e93defa16fe1969e720cf3851c98eced5d99db36df140c2",
+      "url": "https://res.cloudinary.com/kfg4byix/image/upload/f_auto,q_auto/v1796653119/portfolio/8c5caf4deb119f27d6266ce531a53fb9969546cdf46a1fd820e440c43fb99756?_a=BAMAROUu0"
+    },
+    "logos/soundboks.png": {
+      "publicId": "portfolio/b5b146db3cc8b5f559eb91b1419dfaf2e9a4d16bd38b2b4a2588415af5e5f293",
+      "resourceType": "image",
+      "sourceSha256": "fcd73d1de397c559622cf0ed98364c0562fde19dc224fad5b1bce4190f22af57",
+      "url": "https://res.cloudinary.com/kfg4byix/image/upload/f_auto,q_auto/v1796653119/portfolio/b5b146db3cc8b5f559eb91b1419dfaf2e9a4d16bd38b2b4a2588415af5e5f293?_a=BAMAROUu0"
+    },
+    "logos/zen.jpg": {
+      "publicId": "portfolio/9f88cb4bbd0f703fe8dba9d036bd74144d6fdba392656b2962a8f78d8bb29715",
+      "resourceType": "image",
+      "sourceSha256": "2de82ff41c8f81d92d1fd9c8f948bbb65da096e9b3c127f73be317325295330d",
+      "url": "https://res.cloudinary.com/kfg4byix/image/upload/f_auto,q_auto/v1796653121/portfolio/9f88cb4bbd0f703fe8dba9d036bd74144d6fdba392656b2962a8f78d8bb29715?_a=BAMAROUu0"
+    },
+    "OMHU/NC_OMHU-SEP26-D02-C013-REE09_TEDDY-Sofa_UGC-A-roll+B-roll_Storytelling_EN_9x16.mp4": {
+      "publicId": "portfolio/788162353d3fd97b75c1f5e83511edb8c45a04e4ded50f8278289f1ae57bbd88",
+      "resourceType": "video",
+      "sourceSha256": "42b9fe9463aa032f91d524338e47b6e1a395cf71d04b566d85f4d25ee73adf07",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653130/portfolio/788162353d3fd97b75c1f5e83511edb8c45a04e4ded50f8278289f1ae57bbd88.mp4?_a=BAMAROUu0"
+    },
+    "OMHU/NC_OMHU-SEP26-D02-C017-REE13_TEDDY-Sofa_UGC-A-roll+B-roll_Storytelling_EN_9x16.mp4": {
+      "publicId": "portfolio/ee20014620d08e6248cda434198f61a3e74a78421b511306cca212e5fb4b1470",
+      "resourceType": "video",
+      "sourceSha256": "cb8d69fda9b5aece1a461ffd79af352c288e8da17febe399df2f0beb29596901",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653142/portfolio/ee20014620d08e6248cda434198f61a3e74a78421b511306cca212e5fb4b1470.mp4?_a=BAMAROUu0"
+    },
+    "Ooono/NC_OOONO-SEP26-D01-C003-UGV03_CO-DRIVER-NO2-PLUS_UGC-A-roll+B-roll_Problem-solution_EN_9x16.mp4": {
+      "publicId": "portfolio/a4fe7c9bdd9e2c44d790c2e6ad6ce7303f2fd6e23b40bc40b751708bb47fa308",
+      "resourceType": "video",
+      "sourceSha256": "486f6ff13d9580b4f70794794e57b1d14eee27644436bd4a0a77e53a17aa2264",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653156/portfolio/a4fe7c9bdd9e2c44d790c2e6ad6ce7303f2fd6e23b40bc40b751708bb47fa308.mp4?_a=BAMAROUu0"
+    },
+    "Ooono/OOONO_JUN_UGC_1_Nacho_UK_Mix_9x16.mp4": {
+      "publicId": "portfolio/8a2ec1e90256242834de0ac93e37d0718b89277aa959e984b955ef47aa2ba742",
+      "resourceType": "video",
+      "sourceSha256": "23f7b7d0f5a3185054c82fc5a9d0247afa5a640c06f9e936c52f97de983078eb",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653166/portfolio/8a2ec1e90256242834de0ac93e37d0718b89277aa959e984b955ef47aa2ba742.mp4?_a=BAMAROUu0"
+    },
+    "Soundboks/Soundboks_JUL_UGC-1_Dannie_BROAD_Mix_9x16.mp4": {
+      "publicId": "portfolio/10fb215730ec7ac902c0347fc19a29b71b1bb519f984902aee360182cfe1291e",
+      "resourceType": "video",
+      "sourceSha256": "74702e747cdde6e80eb4d71b5cef730c4047d4a6a88c4feddc6dd5724535fc96",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653174/portfolio/10fb215730ec7ac902c0347fc19a29b71b1bb519f984902aee360182cfe1291e.mp4?_a=BAMAROUu0"
+    },
+    "Soundboks/Soundboks_Q2_UGC-1_UK_Mix_9x16.mp4": {
+      "publicId": "portfolio/6af42667acd633830e74f7b7806f503764e90f352252ed42cd053914619eeaaf",
+      "resourceType": "video",
+      "sourceSha256": "e3c741b00a53232951cba503fb61fa02b7d4e141704bff1bcbf77aeb83fd2e83",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653185/portfolio/6af42667acd633830e74f7b7806f503764e90f352252ed42cd053914619eeaaf.mp4?_a=BAMAROUu0"
+    },
+    "ugc localization/1.mp4": {
+      "publicId": "portfolio/dcc3580ea0338b48cb76c811f37ff1c3ccd9d48dfe3fb1c43e73b89c022be075",
+      "resourceType": "video",
+      "sourceSha256": "07a4512a3a0f3d6ca803679588929fa03d295fdcf016e6fffc599e2b23b29519",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653201/portfolio/dcc3580ea0338b48cb76c811f37ff1c3ccd9d48dfe3fb1c43e73b89c022be075.mp4?_a=BAMAROUu0"
+    },
+    "ugc localization/2.mp4": {
+      "publicId": "portfolio/35e7bd423b239d30575adca8c19c9b1de15d50b8799841adfe080a80bb4e572b",
+      "resourceType": "video",
+      "sourceSha256": "d84aa2a627778360a95f00d7d246b1b9b017ba950bf4889e75f47ca7ecc31cf4",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796653217/portfolio/35e7bd423b239d30575adca8c19c9b1de15d50b8799841adfe080a80bb4e572b.mp4?_a=BAMAROUu0"
+    },
+    "ugc localization/3.mov": {
+      "publicId": "portfolio/57ceea95742b6464263c6bdfb4a24a5316d47d136c0b1f0b35e0fb7c902c34ca",
+      "resourceType": "video",
+      "sourceSha256": "f4c334a7bc257b096f4ee731dde0675c18369102423fe2d4bd0af8577266816e",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796654160/portfolio/57ceea95742b6464263c6bdfb4a24a5316d47d136c0b1f0b35e0fb7c902c34ca.mp4?_a=BAMAROUu0"
+    },
+    "ugc localization/4.mp4": {
+      "publicId": "portfolio/9ad2440fed18fb02b097dc0a5c8bedc9e3808e2f289c7a0c159c93bd38b02170",
+      "resourceType": "video",
+      "sourceSha256": "22669117876bc94595efb1da343cee2f957ac038efed0b94a7f368e42ecf727b",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796654171/portfolio/9ad2440fed18fb02b097dc0a5c8bedc9e3808e2f289c7a0c159c93bd38b02170.mp4?_a=BAMAROUu0"
+    },
+    "ugc/1.MOV": {
+      "publicId": "portfolio/5e88e2b76b8a32fdac225736b3debb77d4aa51af3238430a048f3006ac0fccad",
+      "resourceType": "video",
+      "sourceSha256": "3aabe18c22a880baa561673242d270730dfc4bad7c9c067a472e4c6dedc12233",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796654180/portfolio/5e88e2b76b8a32fdac225736b3debb77d4aa51af3238430a048f3006ac0fccad.mp4?_a=BAMAROUu0"
+    },
+    "ugc/2.mp4": {
+      "publicId": "portfolio/7514226f32b202f276406e4b59b2f05d078e7d6106795d2343ba79bc9df0b0e9",
+      "resourceType": "video",
+      "sourceSha256": "7341046840298d21d79e9b5ae5428118bdaed8c8230084b4a76867bb0d502851",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796654191/portfolio/7514226f32b202f276406e4b59b2f05d078e7d6106795d2343ba79bc9df0b0e9.mp4?_a=BAMAROUu0"
+    },
+    "ugc/3.mp4": {
+      "publicId": "portfolio/a1b20dd38073c1f841ee2887cdf8ffc94755f6f247760c3db691aa13a6d8be8f",
+      "resourceType": "video",
+      "sourceSha256": "4df05df7bd6ed8843dd774734c5065467ed82e5e8e07bc5e6f0780d76fc7eecc",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796654202/portfolio/a1b20dd38073c1f841ee2887cdf8ffc94755f6f247760c3db691aa13a6d8be8f.mp4?_a=BAMAROUu0"
+    },
+    "ugc/4.mp4": {
+      "publicId": "portfolio/d6250f436b6f6e9fd6f0fc9ee245ad0900a8d6472efd14d58872c7425c7d3584",
+      "resourceType": "video",
+      "sourceSha256": "6626c827e17b8abb0ff7f7ef0eb60dfdb679a8582385790791fddbde3eae4676",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796654213/portfolio/d6250f436b6f6e9fd6f0fc9ee245ad0900a8d6472efd14d58872c7425c7d3584.mp4?_a=BAMAROUu0"
+    },
+    "ugc/Bbhugme_JULY_UGC-2_Lara_BROAD_Mix_9x16.mp4": {
+      "publicId": "portfolio/f2e21feca8649ec3335a22a4e9e84d147d679dd6ae7f96a09d0680b43f00c922",
+      "resourceType": "video",
+      "sourceSha256": "3ff322f19c960c2f5a673a02cef56ebfc97676754930efae3090ffc8e9858b24",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796654222/portfolio/f2e21feca8649ec3335a22a4e9e84d147d679dd6ae7f96a09d0680b43f00c922.mp4?_a=BAMAROUu0"
+    },
+    "ugc/Bbhugme_MAY_UGC-3&4_Steph_BROAD_Mix_9x16.mp4": {
+      "publicId": "portfolio/550ad0a4766ec4849ca84f563a2b8a5ab27f682bb7a0cda9484f128e997f7795",
+      "resourceType": "video",
+      "sourceSha256": "82524c42b7f4ecaf99e36c34a944bdfd690343a4a22b85c846c54639cd2c0848",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796654232/portfolio/550ad0a4766ec4849ca84f563a2b8a5ab27f682bb7a0cda9484f128e997f7795.mp4?_a=BAMAROUu0"
+    },
+    "ugc/CorkBox_JUN_UGC-10_Corkbox_BROAD_Mix_9x16.mp4": {
+      "publicId": "portfolio/9751899f1c453810dbfa574402762827d25a52350611e15107ce95dd76d42eaf",
+      "resourceType": "video",
+      "sourceSha256": "344933fea6b3daf2788ecfbd6c55a0990951b172c4d04ef47007c18a07629143",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796654242/portfolio/9751899f1c453810dbfa574402762827d25a52350611e15107ce95dd76d42eaf.mp4?_a=BAMAROUu0"
+    },
+    "ugc/Soundboks_JUL_UGC-8_Daniel_BROAD_Mix_9x16.mp4": {
+      "publicId": "portfolio/0876e2a606c8e885650b31d2ef1b4b3a13b2d955cc7514711d21d7179c1e337a",
+      "resourceType": "video",
+      "sourceSha256": "d20551706d80d0bfc6013c2f3f3c85b0a964363f7ca6a36571959cabd71f3373",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796654250/portfolio/0876e2a606c8e885650b31d2ef1b4b3a13b2d955cc7514711d21d7179c1e337a.mp4?_a=BAMAROUu0"
+    },
+    "zen/ugc-ad-1.mp4": {
+      "publicId": "portfolio/a930ddf52214837425ae98d754a4ff73ac5da13b1b58b3992c6944237fef55fa",
+      "resourceType": "video",
+      "sourceSha256": "2d7c4283bfd5d9fefba3465c4d22e56d1323de9c700588d212db650d5296d4cf",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796654258/portfolio/a930ddf52214837425ae98d754a4ff73ac5da13b1b58b3992c6944237fef55fa.mp4?_a=BAMAROUu0"
+    },
+    "zen/ugc-ad-4.mp4": {
+      "publicId": "portfolio/f97c5a1f3de8259b5729796926fbb8d3ea9ec3b22b086184ac20ac8d4c9d765b",
+      "resourceType": "video",
+      "sourceSha256": "9d980aa2f6503b2c6bb45a1bdbad3d28b51905bf9191d21d7d4a4eafb842d7b2",
+      "url": "https://res.cloudinary.com/kfg4byix/video/upload/q_auto/v1796654262/portfolio/f97c5a1f3de8259b5729796926fbb8d3ea9ec3b22b086184ac20ac8d4c9d765b.mp4?_a=BAMAROUu0"
+    }
+  }
+}
