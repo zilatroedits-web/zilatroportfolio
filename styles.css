@@ -870,7 +870,7 @@ footer > a:last-child,
 
 .contact-details {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
   padding-top: 17px;
   border-top: 1px solid #738a46;
@@ -892,11 +892,6 @@ footer > a:last-child,
   color: var(--bg);
   font-size: 12px;
   text-decoration: none;
-}
-
-.contact-placeholder {
-  color: #4f652e;
-  font-size: 12px;
 }
 
 .contact-details a:hover {
